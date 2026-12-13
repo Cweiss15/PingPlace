@@ -2,8 +2,6 @@
 
 A commuter alert web app that wakes you up based on **travel time**, not clock time. Set a destination, configure how many minutes before arrival you want to be alerted, and PingPlace monitors your live location in the background — firing a notification and audio alarm when you're close enough.
 
-🔗 **Live demo:** https://pingplace.onrender.com
-
 ---
 
 ## How it works
@@ -137,18 +135,6 @@ pytest
 ```
 
 Tests cover device service, ETA service, subway routing, and API routes. The app factory pattern means each test gets a clean database.
-
----
-
-## Deployment (Render)
-
-1. Create a new **Web Service** on Render, connected to this repo
-2. Set build command: `pip install -r requirements.txt`
-3. Set start command: `gunicorn app:app`
-4. Add a **PostgreSQL** instance on Render and copy the connection URL into the `DATABASE_URL` environment variable
-5. Add your other environment variables in the Render dashboard
-
-Render provides HTTPS automatically.
 
 ---
 
